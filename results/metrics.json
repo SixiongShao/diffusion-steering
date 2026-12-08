@@ -1,0 +1,133 @@
+{
+  "population": {
+    "root_id": "11124165680494942804",
+    "before_after_group_mass": [
+      [
+        0.17823592591463283,
+        0.3840546124018378,
+        0.4377094616835296
+      ],
+      [
+        0.4942905218139075,
+        0.20426418428576673,
+        0.30144529390032543
+      ]
+    ],
+    "before_after_expert_action_1": [
+      0.5857889681844075,
+      -0.9728391896248535
+    ]
+  },
+  "ordinary_validation": {
+    "affine": {
+      "update": 4900,
+      "validation_mse": 1.2278466558611812e-06
+    },
+    "ridge": {
+      "update": 5000,
+      "validation_mse": 4.411371984378368e-08
+    },
+    "clusters": {
+      "update": 5000,
+      "validation_mse": 7.186163673445627e-08
+    }
+  },
+  "paired_feedback": {
+    "0.35": {
+      "roots": 32,
+      "expert_student_delta_a1": [
+        -0.5732898875503889,
+        -0.5976185983745381
+      ]
+    },
+    "1.0": {
+      "roots": 32,
+      "expert_student_delta_a1": [
+        -1.5459199478754115,
+        -2.011888793669641
+      ]
+    }
+  },
+  "neural": {
+    "B64_percent_reduction_one_two": [
+      15.595721333104928,
+      13.564142906506849
+    ],
+    "B128_percent_further_reduction_two": 2.4270832040776265,
+    "high_combined_two_ordinary_B128": [
+      0.012992300549003018,
+      0.010441270357537984
+    ],
+    "high_displacement_resource_two_ordinary": [
+      0.0036490738544494835,
+      0.04066269449214726
+    ]
+  },
+  "coverage": {
+    "event_steps": [
+      24,
+      43,
+      62,
+      121,
+      139
+    ],
+    "radius": 0.8905584677602313,
+    "gap_steps": [
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159
+    ],
+    "budgets": [
+      1,
+      8,
+      16,
+      32,
+      64
+    ],
+    "draws": 100,
+    "failed_draws": [
+      100,
+      95,
+      90,
+      78,
+      54
+    ],
+    "B64_covered_and_uncovered_peak": [
+      0.053881374996355154,
+      0.07025028603986178
+    ],
+    "B64_percent_lower_peak_if_covered": 23.300846112168838,
+    "B32_to_B64_lower_higher_same": [
+      57,
+      34,
+      9
+    ],
+    "calibration_episodes": 1024,
+    "hit_any_and_all": [
+      12,
+      9
+    ],
+    "B64_plugin_bounds": [
+      0.47027898835915644,
+      0.5683678174500273
+    ]
+  }
+}

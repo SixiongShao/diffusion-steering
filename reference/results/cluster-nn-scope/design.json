@@ -1,0 +1,23 @@
+{
+  "test_root": 0,
+  "family": "combined",
+  "severity": "high",
+  "shocks": 5,
+  "draws": 100,
+  "calibration": 1024,
+  "budgets": [
+    0,
+    1,
+    8,
+    16,
+    32,
+    64
+  ],
+  "r": 0.8905584677602313,
+  "radius_rule": "half the worst ordinary-only distance",
+  "scale": [
+    0.2886694963535304,
+    0.18225203011709004,
+    0.1374734111353914
+  ]
+}

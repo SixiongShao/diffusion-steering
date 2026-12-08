@@ -1,0 +1,4 @@
+-r requirements-analysis.txt
+scipy==1.18.0
+torch==2.15.0
+POT==0.9.7.post1

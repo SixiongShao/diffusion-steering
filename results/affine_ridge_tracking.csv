@@ -1,0 +1,5 @@
+Benchmark,Policy,No shocks,One shock,Two shocks
+affine,ordinary,3.166,5.150,7.214
+affine,B=32,3.107,4.034,5.815
+ridge,ordinary,0.847,1.076,1.431
+ridge,B=32,0.766,0.850,1.077
